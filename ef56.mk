@@ -33,8 +33,12 @@ PRODUCT_PACKAGES += \
 
 # NFC
 PRODUCT_PACKAGES += \
-	nfc.msm8974 \
-	libpn544_fw
+    Nfc \
+    libnfc \
+    libnfc_ndef \
+    libnfc_jni \
+    nfc.msm8974 \
+    libpn544_fw
 
 # Thermal config
 PRODUCT_COPY_FILES += \

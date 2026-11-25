@@ -30,7 +30,8 @@ include $(BUILD_SHARED_LIBRARY)
 include $(CLEAR_VARS)
 
 LOCAL_MODULE := libpn544_fw
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/firmware
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_SHARED_LIBRARIES)/firmware
+LOCAL_POST_INSTALL_CMD := mkdir -p $(TARGET_OUT_VENDOR)/firmware && ln -sf ../lib/firmware/libpn544_fw.so $(TARGET_OUT_VENDOR)/firmware/libpn544_fw.so
 LOCAL_SRC_FILES := pn544_fw.c
 LOCAL_MODULE_TAGS := optional
 LOCAL_CFLAGS := -Wall -Werror
